@@ -1,0 +1,6 @@
+<linker>
+  <!-- GraphicsQualityManager sets URP render scale / MSAA through reflection.
+       Keep the URP runtime assembly from being stripped on IL2CPP Android builds,
+       otherwise the Low/Medium/High render-scale switch silently does nothing. -->
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime" preserve="all"/>
+</linker>

@@ -1,0 +1,49 @@
+{
+  "project": "Desi Highway Racer",
+  "engine": "Unity 6 (Universal Render Pipeline - URP)",
+  "target_market": "India First (Play Store Android), Global-ready",
+  "recommended_first_apk_size_mb": "120-250 MB (compressed AAB/ASTC)",
+  "graphics_presets": {
+    "Low": {
+      "target_ram": "2-4 GB Android phones",
+      "target_fps": 30,
+      "shadows": "Disabled",
+      "render_scale": 0.75,
+      "post_processing_weight": 0.0
+    },
+    "Medium": {
+      "target_ram": "6 GB+ Android phones (default)",
+      "target_fps": 60,
+      "shadows": "Soft directional",
+      "render_scale": 0.9,
+      "post_processing_weight": 0.75
+    },
+    "High": {
+      "target_ram": "Flagships & Reels/Shorts Recording",
+      "target_fps": 60,
+      "shadows": "Soft directional (115m)",
+      "render_scale": 1.0,
+      "post_processing_weight": 1.0
+    }
+  },
+  "map_vibes": [
+    "Golden Sunset Highway",
+    "Monsoon Night Flyover",
+    "Foggy Pahari Road"
+  ],
+  "monetization_india": {
+    "primary": "Rewarded Video (Revive/Free Repair, 2X Coins, 1-Race Free Test Drive)",
+    "secondary": "Interstitial (150s minimum cooldown, never mid-race)",
+    "micro_iap_inr": {
+      "coins_pack_19": 19,
+      "remove_ads_29": 29,
+      "starter_garage_49": 49
+    }
+  },
+  "play_store_requirements": {
+    "target_api_level": "API 36 (Android 16)",
+    "closed_testing": "Minimum 12 testers continuously opted in for 14 days",
+    "architecture": "ARM64 + IL2CPP",
+    "texture_compression": "ASTC"
+  }
+}
